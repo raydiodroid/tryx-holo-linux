@@ -1,0 +1,2 @@
+# Non-root access for TRYX HOLO 360 (USB 391a:1051)
+SUBSYSTEM=="usb", ATTR{idVendor}=="391a", ATTR{idProduct}=="1051", MODE="0660", GROUP="plugdev", TAG+="uaccess"
