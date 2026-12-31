@@ -1,6 +1,10 @@
 # tryx-holo-linux (`holo-ctl`)
 
+**English** | [简体中文](README.zh-CN.md)
+
 Zero-dependency Linux CLI uploader, instant media switcher, and brightness controller for the **TRYX HOLO 360** holographic AIO cooler (`USB 391a:1051`).
+
+![tryx-holo-linux showcase](docs/assets/demo-showcase.png)
 
 - **Zero Python runtime dependencies**: uses Python's standard library + system `libusb-1.0.so.0` via `ctypes` (and optional `ffmpeg` when auto-transcoding `.mp4`/`.gif`/images).
 - **Fixes animated playback on HOLO 360**: encodes and uploads **pure raw Annex-B H.264** (`640×480 @ 60 fps`, byte-for-byte matching factory preset `AUD+SPS+PPS` with **no `MXHD` wrapper header**), preventing the Frame-0 freeze observed when uploading with `MXHD`-wrapped streams.
